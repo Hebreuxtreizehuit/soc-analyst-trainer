@@ -1,0 +1,7 @@
+{
+  "name": "SOC Analyst Trainer",
+  "short_name": "SOC Trainer",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "icons": []
+}

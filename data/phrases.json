@@ -1,0 +1,1802 @@
+[
+  {
+    "id": 1,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 1",
+    "fr": "Exemple d'expression de rapport SOC 1"
+  },
+  {
+    "id": 2,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 2",
+    "fr": "Exemple d'expression de rapport SOC 2"
+  },
+  {
+    "id": 3,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 3",
+    "fr": "Exemple d'expression de rapport SOC 3"
+  },
+  {
+    "id": 4,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 4",
+    "fr": "Exemple d'expression de rapport SOC 4"
+  },
+  {
+    "id": 5,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 5",
+    "fr": "Exemple d'expression de rapport SOC 5"
+  },
+  {
+    "id": 6,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 6",
+    "fr": "Exemple d'expression de rapport SOC 6"
+  },
+  {
+    "id": 7,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 7",
+    "fr": "Exemple d'expression de rapport SOC 7"
+  },
+  {
+    "id": 8,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 8",
+    "fr": "Exemple d'expression de rapport SOC 8"
+  },
+  {
+    "id": 9,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 9",
+    "fr": "Exemple d'expression de rapport SOC 9"
+  },
+  {
+    "id": 10,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 10",
+    "fr": "Exemple d'expression de rapport SOC 10"
+  },
+  {
+    "id": 11,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 11",
+    "fr": "Exemple d'expression de rapport SOC 11"
+  },
+  {
+    "id": 12,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 12",
+    "fr": "Exemple d'expression de rapport SOC 12"
+  },
+  {
+    "id": 13,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 13",
+    "fr": "Exemple d'expression de rapport SOC 13"
+  },
+  {
+    "id": 14,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 14",
+    "fr": "Exemple d'expression de rapport SOC 14"
+  },
+  {
+    "id": 15,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 15",
+    "fr": "Exemple d'expression de rapport SOC 15"
+  },
+  {
+    "id": 16,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 16",
+    "fr": "Exemple d'expression de rapport SOC 16"
+  },
+  {
+    "id": 17,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 17",
+    "fr": "Exemple d'expression de rapport SOC 17"
+  },
+  {
+    "id": 18,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 18",
+    "fr": "Exemple d'expression de rapport SOC 18"
+  },
+  {
+    "id": 19,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 19",
+    "fr": "Exemple d'expression de rapport SOC 19"
+  },
+  {
+    "id": 20,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 20",
+    "fr": "Exemple d'expression de rapport SOC 20"
+  },
+  {
+    "id": 21,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 21",
+    "fr": "Exemple d'expression de rapport SOC 21"
+  },
+  {
+    "id": 22,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 22",
+    "fr": "Exemple d'expression de rapport SOC 22"
+  },
+  {
+    "id": 23,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 23",
+    "fr": "Exemple d'expression de rapport SOC 23"
+  },
+  {
+    "id": 24,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 24",
+    "fr": "Exemple d'expression de rapport SOC 24"
+  },
+  {
+    "id": 25,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 25",
+    "fr": "Exemple d'expression de rapport SOC 25"
+  },
+  {
+    "id": 26,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 26",
+    "fr": "Exemple d'expression de rapport SOC 26"
+  },
+  {
+    "id": 27,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 27",
+    "fr": "Exemple d'expression de rapport SOC 27"
+  },
+  {
+    "id": 28,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 28",
+    "fr": "Exemple d'expression de rapport SOC 28"
+  },
+  {
+    "id": 29,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 29",
+    "fr": "Exemple d'expression de rapport SOC 29"
+  },
+  {
+    "id": 30,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 30",
+    "fr": "Exemple d'expression de rapport SOC 30"
+  },
+  {
+    "id": 31,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 31",
+    "fr": "Exemple d'expression de rapport SOC 31"
+  },
+  {
+    "id": 32,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 32",
+    "fr": "Exemple d'expression de rapport SOC 32"
+  },
+  {
+    "id": 33,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 33",
+    "fr": "Exemple d'expression de rapport SOC 33"
+  },
+  {
+    "id": 34,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 34",
+    "fr": "Exemple d'expression de rapport SOC 34"
+  },
+  {
+    "id": 35,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 35",
+    "fr": "Exemple d'expression de rapport SOC 35"
+  },
+  {
+    "id": 36,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 36",
+    "fr": "Exemple d'expression de rapport SOC 36"
+  },
+  {
+    "id": 37,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 37",
+    "fr": "Exemple d'expression de rapport SOC 37"
+  },
+  {
+    "id": 38,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 38",
+    "fr": "Exemple d'expression de rapport SOC 38"
+  },
+  {
+    "id": 39,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 39",
+    "fr": "Exemple d'expression de rapport SOC 39"
+  },
+  {
+    "id": 40,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 40",
+    "fr": "Exemple d'expression de rapport SOC 40"
+  },
+  {
+    "id": 41,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 41",
+    "fr": "Exemple d'expression de rapport SOC 41"
+  },
+  {
+    "id": 42,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 42",
+    "fr": "Exemple d'expression de rapport SOC 42"
+  },
+  {
+    "id": 43,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 43",
+    "fr": "Exemple d'expression de rapport SOC 43"
+  },
+  {
+    "id": 44,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 44",
+    "fr": "Exemple d'expression de rapport SOC 44"
+  },
+  {
+    "id": 45,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 45",
+    "fr": "Exemple d'expression de rapport SOC 45"
+  },
+  {
+    "id": 46,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 46",
+    "fr": "Exemple d'expression de rapport SOC 46"
+  },
+  {
+    "id": 47,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 47",
+    "fr": "Exemple d'expression de rapport SOC 47"
+  },
+  {
+    "id": 48,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 48",
+    "fr": "Exemple d'expression de rapport SOC 48"
+  },
+  {
+    "id": 49,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 49",
+    "fr": "Exemple d'expression de rapport SOC 49"
+  },
+  {
+    "id": 50,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 50",
+    "fr": "Exemple d'expression de rapport SOC 50"
+  },
+  {
+    "id": 51,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 51",
+    "fr": "Exemple d'expression de rapport SOC 51"
+  },
+  {
+    "id": 52,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 52",
+    "fr": "Exemple d'expression de rapport SOC 52"
+  },
+  {
+    "id": 53,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 53",
+    "fr": "Exemple d'expression de rapport SOC 53"
+  },
+  {
+    "id": 54,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 54",
+    "fr": "Exemple d'expression de rapport SOC 54"
+  },
+  {
+    "id": 55,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 55",
+    "fr": "Exemple d'expression de rapport SOC 55"
+  },
+  {
+    "id": 56,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 56",
+    "fr": "Exemple d'expression de rapport SOC 56"
+  },
+  {
+    "id": 57,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 57",
+    "fr": "Exemple d'expression de rapport SOC 57"
+  },
+  {
+    "id": 58,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 58",
+    "fr": "Exemple d'expression de rapport SOC 58"
+  },
+  {
+    "id": 59,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 59",
+    "fr": "Exemple d'expression de rapport SOC 59"
+  },
+  {
+    "id": 60,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 60",
+    "fr": "Exemple d'expression de rapport SOC 60"
+  },
+  {
+    "id": 61,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 61",
+    "fr": "Exemple d'expression de rapport SOC 61"
+  },
+  {
+    "id": 62,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 62",
+    "fr": "Exemple d'expression de rapport SOC 62"
+  },
+  {
+    "id": 63,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 63",
+    "fr": "Exemple d'expression de rapport SOC 63"
+  },
+  {
+    "id": 64,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 64",
+    "fr": "Exemple d'expression de rapport SOC 64"
+  },
+  {
+    "id": 65,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 65",
+    "fr": "Exemple d'expression de rapport SOC 65"
+  },
+  {
+    "id": 66,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 66",
+    "fr": "Exemple d'expression de rapport SOC 66"
+  },
+  {
+    "id": 67,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 67",
+    "fr": "Exemple d'expression de rapport SOC 67"
+  },
+  {
+    "id": 68,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 68",
+    "fr": "Exemple d'expression de rapport SOC 68"
+  },
+  {
+    "id": 69,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 69",
+    "fr": "Exemple d'expression de rapport SOC 69"
+  },
+  {
+    "id": 70,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 70",
+    "fr": "Exemple d'expression de rapport SOC 70"
+  },
+  {
+    "id": 71,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 71",
+    "fr": "Exemple d'expression de rapport SOC 71"
+  },
+  {
+    "id": 72,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 72",
+    "fr": "Exemple d'expression de rapport SOC 72"
+  },
+  {
+    "id": 73,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 73",
+    "fr": "Exemple d'expression de rapport SOC 73"
+  },
+  {
+    "id": 74,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 74",
+    "fr": "Exemple d'expression de rapport SOC 74"
+  },
+  {
+    "id": 75,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 75",
+    "fr": "Exemple d'expression de rapport SOC 75"
+  },
+  {
+    "id": 76,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 76",
+    "fr": "Exemple d'expression de rapport SOC 76"
+  },
+  {
+    "id": 77,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 77",
+    "fr": "Exemple d'expression de rapport SOC 77"
+  },
+  {
+    "id": 78,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 78",
+    "fr": "Exemple d'expression de rapport SOC 78"
+  },
+  {
+    "id": 79,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 79",
+    "fr": "Exemple d'expression de rapport SOC 79"
+  },
+  {
+    "id": 80,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 80",
+    "fr": "Exemple d'expression de rapport SOC 80"
+  },
+  {
+    "id": 81,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 81",
+    "fr": "Exemple d'expression de rapport SOC 81"
+  },
+  {
+    "id": 82,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 82",
+    "fr": "Exemple d'expression de rapport SOC 82"
+  },
+  {
+    "id": 83,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 83",
+    "fr": "Exemple d'expression de rapport SOC 83"
+  },
+  {
+    "id": 84,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 84",
+    "fr": "Exemple d'expression de rapport SOC 84"
+  },
+  {
+    "id": 85,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 85",
+    "fr": "Exemple d'expression de rapport SOC 85"
+  },
+  {
+    "id": 86,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 86",
+    "fr": "Exemple d'expression de rapport SOC 86"
+  },
+  {
+    "id": 87,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 87",
+    "fr": "Exemple d'expression de rapport SOC 87"
+  },
+  {
+    "id": 88,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 88",
+    "fr": "Exemple d'expression de rapport SOC 88"
+  },
+  {
+    "id": 89,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 89",
+    "fr": "Exemple d'expression de rapport SOC 89"
+  },
+  {
+    "id": 90,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 90",
+    "fr": "Exemple d'expression de rapport SOC 90"
+  },
+  {
+    "id": 91,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 91",
+    "fr": "Exemple d'expression de rapport SOC 91"
+  },
+  {
+    "id": 92,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 92",
+    "fr": "Exemple d'expression de rapport SOC 92"
+  },
+  {
+    "id": 93,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 93",
+    "fr": "Exemple d'expression de rapport SOC 93"
+  },
+  {
+    "id": 94,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 94",
+    "fr": "Exemple d'expression de rapport SOC 94"
+  },
+  {
+    "id": 95,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 95",
+    "fr": "Exemple d'expression de rapport SOC 95"
+  },
+  {
+    "id": 96,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 96",
+    "fr": "Exemple d'expression de rapport SOC 96"
+  },
+  {
+    "id": 97,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 97",
+    "fr": "Exemple d'expression de rapport SOC 97"
+  },
+  {
+    "id": 98,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 98",
+    "fr": "Exemple d'expression de rapport SOC 98"
+  },
+  {
+    "id": 99,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 99",
+    "fr": "Exemple d'expression de rapport SOC 99"
+  },
+  {
+    "id": 100,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 100",
+    "fr": "Exemple d'expression de rapport SOC 100"
+  },
+  {
+    "id": 101,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 101",
+    "fr": "Exemple d'expression de rapport SOC 101"
+  },
+  {
+    "id": 102,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 102",
+    "fr": "Exemple d'expression de rapport SOC 102"
+  },
+  {
+    "id": 103,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 103",
+    "fr": "Exemple d'expression de rapport SOC 103"
+  },
+  {
+    "id": 104,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 104",
+    "fr": "Exemple d'expression de rapport SOC 104"
+  },
+  {
+    "id": 105,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 105",
+    "fr": "Exemple d'expression de rapport SOC 105"
+  },
+  {
+    "id": 106,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 106",
+    "fr": "Exemple d'expression de rapport SOC 106"
+  },
+  {
+    "id": 107,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 107",
+    "fr": "Exemple d'expression de rapport SOC 107"
+  },
+  {
+    "id": 108,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 108",
+    "fr": "Exemple d'expression de rapport SOC 108"
+  },
+  {
+    "id": 109,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 109",
+    "fr": "Exemple d'expression de rapport SOC 109"
+  },
+  {
+    "id": 110,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 110",
+    "fr": "Exemple d'expression de rapport SOC 110"
+  },
+  {
+    "id": 111,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 111",
+    "fr": "Exemple d'expression de rapport SOC 111"
+  },
+  {
+    "id": 112,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 112",
+    "fr": "Exemple d'expression de rapport SOC 112"
+  },
+  {
+    "id": 113,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 113",
+    "fr": "Exemple d'expression de rapport SOC 113"
+  },
+  {
+    "id": 114,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 114",
+    "fr": "Exemple d'expression de rapport SOC 114"
+  },
+  {
+    "id": 115,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 115",
+    "fr": "Exemple d'expression de rapport SOC 115"
+  },
+  {
+    "id": 116,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 116",
+    "fr": "Exemple d'expression de rapport SOC 116"
+  },
+  {
+    "id": 117,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 117",
+    "fr": "Exemple d'expression de rapport SOC 117"
+  },
+  {
+    "id": 118,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 118",
+    "fr": "Exemple d'expression de rapport SOC 118"
+  },
+  {
+    "id": 119,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 119",
+    "fr": "Exemple d'expression de rapport SOC 119"
+  },
+  {
+    "id": 120,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 120",
+    "fr": "Exemple d'expression de rapport SOC 120"
+  },
+  {
+    "id": 121,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 121",
+    "fr": "Exemple d'expression de rapport SOC 121"
+  },
+  {
+    "id": 122,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 122",
+    "fr": "Exemple d'expression de rapport SOC 122"
+  },
+  {
+    "id": 123,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 123",
+    "fr": "Exemple d'expression de rapport SOC 123"
+  },
+  {
+    "id": 124,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 124",
+    "fr": "Exemple d'expression de rapport SOC 124"
+  },
+  {
+    "id": 125,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 125",
+    "fr": "Exemple d'expression de rapport SOC 125"
+  },
+  {
+    "id": 126,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 126",
+    "fr": "Exemple d'expression de rapport SOC 126"
+  },
+  {
+    "id": 127,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 127",
+    "fr": "Exemple d'expression de rapport SOC 127"
+  },
+  {
+    "id": 128,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 128",
+    "fr": "Exemple d'expression de rapport SOC 128"
+  },
+  {
+    "id": 129,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 129",
+    "fr": "Exemple d'expression de rapport SOC 129"
+  },
+  {
+    "id": 130,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 130",
+    "fr": "Exemple d'expression de rapport SOC 130"
+  },
+  {
+    "id": 131,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 131",
+    "fr": "Exemple d'expression de rapport SOC 131"
+  },
+  {
+    "id": 132,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 132",
+    "fr": "Exemple d'expression de rapport SOC 132"
+  },
+  {
+    "id": 133,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 133",
+    "fr": "Exemple d'expression de rapport SOC 133"
+  },
+  {
+    "id": 134,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 134",
+    "fr": "Exemple d'expression de rapport SOC 134"
+  },
+  {
+    "id": 135,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 135",
+    "fr": "Exemple d'expression de rapport SOC 135"
+  },
+  {
+    "id": 136,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 136",
+    "fr": "Exemple d'expression de rapport SOC 136"
+  },
+  {
+    "id": 137,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 137",
+    "fr": "Exemple d'expression de rapport SOC 137"
+  },
+  {
+    "id": 138,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 138",
+    "fr": "Exemple d'expression de rapport SOC 138"
+  },
+  {
+    "id": 139,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 139",
+    "fr": "Exemple d'expression de rapport SOC 139"
+  },
+  {
+    "id": 140,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 140",
+    "fr": "Exemple d'expression de rapport SOC 140"
+  },
+  {
+    "id": 141,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 141",
+    "fr": "Exemple d'expression de rapport SOC 141"
+  },
+  {
+    "id": 142,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 142",
+    "fr": "Exemple d'expression de rapport SOC 142"
+  },
+  {
+    "id": 143,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 143",
+    "fr": "Exemple d'expression de rapport SOC 143"
+  },
+  {
+    "id": 144,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 144",
+    "fr": "Exemple d'expression de rapport SOC 144"
+  },
+  {
+    "id": 145,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 145",
+    "fr": "Exemple d'expression de rapport SOC 145"
+  },
+  {
+    "id": 146,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 146",
+    "fr": "Exemple d'expression de rapport SOC 146"
+  },
+  {
+    "id": 147,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 147",
+    "fr": "Exemple d'expression de rapport SOC 147"
+  },
+  {
+    "id": 148,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 148",
+    "fr": "Exemple d'expression de rapport SOC 148"
+  },
+  {
+    "id": 149,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 149",
+    "fr": "Exemple d'expression de rapport SOC 149"
+  },
+  {
+    "id": 150,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 150",
+    "fr": "Exemple d'expression de rapport SOC 150"
+  },
+  {
+    "id": 151,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 151",
+    "fr": "Exemple d'expression de rapport SOC 151"
+  },
+  {
+    "id": 152,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 152",
+    "fr": "Exemple d'expression de rapport SOC 152"
+  },
+  {
+    "id": 153,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 153",
+    "fr": "Exemple d'expression de rapport SOC 153"
+  },
+  {
+    "id": 154,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 154",
+    "fr": "Exemple d'expression de rapport SOC 154"
+  },
+  {
+    "id": 155,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 155",
+    "fr": "Exemple d'expression de rapport SOC 155"
+  },
+  {
+    "id": 156,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 156",
+    "fr": "Exemple d'expression de rapport SOC 156"
+  },
+  {
+    "id": 157,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 157",
+    "fr": "Exemple d'expression de rapport SOC 157"
+  },
+  {
+    "id": 158,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 158",
+    "fr": "Exemple d'expression de rapport SOC 158"
+  },
+  {
+    "id": 159,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 159",
+    "fr": "Exemple d'expression de rapport SOC 159"
+  },
+  {
+    "id": 160,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 160",
+    "fr": "Exemple d'expression de rapport SOC 160"
+  },
+  {
+    "id": 161,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 161",
+    "fr": "Exemple d'expression de rapport SOC 161"
+  },
+  {
+    "id": 162,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 162",
+    "fr": "Exemple d'expression de rapport SOC 162"
+  },
+  {
+    "id": 163,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 163",
+    "fr": "Exemple d'expression de rapport SOC 163"
+  },
+  {
+    "id": 164,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 164",
+    "fr": "Exemple d'expression de rapport SOC 164"
+  },
+  {
+    "id": 165,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 165",
+    "fr": "Exemple d'expression de rapport SOC 165"
+  },
+  {
+    "id": 166,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 166",
+    "fr": "Exemple d'expression de rapport SOC 166"
+  },
+  {
+    "id": 167,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 167",
+    "fr": "Exemple d'expression de rapport SOC 167"
+  },
+  {
+    "id": 168,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 168",
+    "fr": "Exemple d'expression de rapport SOC 168"
+  },
+  {
+    "id": 169,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 169",
+    "fr": "Exemple d'expression de rapport SOC 169"
+  },
+  {
+    "id": 170,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 170",
+    "fr": "Exemple d'expression de rapport SOC 170"
+  },
+  {
+    "id": 171,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 171",
+    "fr": "Exemple d'expression de rapport SOC 171"
+  },
+  {
+    "id": 172,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 172",
+    "fr": "Exemple d'expression de rapport SOC 172"
+  },
+  {
+    "id": 173,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 173",
+    "fr": "Exemple d'expression de rapport SOC 173"
+  },
+  {
+    "id": 174,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 174",
+    "fr": "Exemple d'expression de rapport SOC 174"
+  },
+  {
+    "id": 175,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 175",
+    "fr": "Exemple d'expression de rapport SOC 175"
+  },
+  {
+    "id": 176,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 176",
+    "fr": "Exemple d'expression de rapport SOC 176"
+  },
+  {
+    "id": 177,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 177",
+    "fr": "Exemple d'expression de rapport SOC 177"
+  },
+  {
+    "id": 178,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 178",
+    "fr": "Exemple d'expression de rapport SOC 178"
+  },
+  {
+    "id": 179,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 179",
+    "fr": "Exemple d'expression de rapport SOC 179"
+  },
+  {
+    "id": 180,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 180",
+    "fr": "Exemple d'expression de rapport SOC 180"
+  },
+  {
+    "id": 181,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 181",
+    "fr": "Exemple d'expression de rapport SOC 181"
+  },
+  {
+    "id": 182,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 182",
+    "fr": "Exemple d'expression de rapport SOC 182"
+  },
+  {
+    "id": 183,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 183",
+    "fr": "Exemple d'expression de rapport SOC 183"
+  },
+  {
+    "id": 184,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 184",
+    "fr": "Exemple d'expression de rapport SOC 184"
+  },
+  {
+    "id": 185,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 185",
+    "fr": "Exemple d'expression de rapport SOC 185"
+  },
+  {
+    "id": 186,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 186",
+    "fr": "Exemple d'expression de rapport SOC 186"
+  },
+  {
+    "id": 187,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 187",
+    "fr": "Exemple d'expression de rapport SOC 187"
+  },
+  {
+    "id": 188,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 188",
+    "fr": "Exemple d'expression de rapport SOC 188"
+  },
+  {
+    "id": 189,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 189",
+    "fr": "Exemple d'expression de rapport SOC 189"
+  },
+  {
+    "id": 190,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 190",
+    "fr": "Exemple d'expression de rapport SOC 190"
+  },
+  {
+    "id": 191,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 191",
+    "fr": "Exemple d'expression de rapport SOC 191"
+  },
+  {
+    "id": 192,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 192",
+    "fr": "Exemple d'expression de rapport SOC 192"
+  },
+  {
+    "id": 193,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 193",
+    "fr": "Exemple d'expression de rapport SOC 193"
+  },
+  {
+    "id": 194,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 194",
+    "fr": "Exemple d'expression de rapport SOC 194"
+  },
+  {
+    "id": 195,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 195",
+    "fr": "Exemple d'expression de rapport SOC 195"
+  },
+  {
+    "id": 196,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 196",
+    "fr": "Exemple d'expression de rapport SOC 196"
+  },
+  {
+    "id": 197,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 197",
+    "fr": "Exemple d'expression de rapport SOC 197"
+  },
+  {
+    "id": 198,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 198",
+    "fr": "Exemple d'expression de rapport SOC 198"
+  },
+  {
+    "id": 199,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 199",
+    "fr": "Exemple d'expression de rapport SOC 199"
+  },
+  {
+    "id": 200,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 200",
+    "fr": "Exemple d'expression de rapport SOC 200"
+  },
+  {
+    "id": 201,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 201",
+    "fr": "Exemple d'expression de rapport SOC 201"
+  },
+  {
+    "id": 202,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 202",
+    "fr": "Exemple d'expression de rapport SOC 202"
+  },
+  {
+    "id": 203,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 203",
+    "fr": "Exemple d'expression de rapport SOC 203"
+  },
+  {
+    "id": 204,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 204",
+    "fr": "Exemple d'expression de rapport SOC 204"
+  },
+  {
+    "id": 205,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 205",
+    "fr": "Exemple d'expression de rapport SOC 205"
+  },
+  {
+    "id": 206,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 206",
+    "fr": "Exemple d'expression de rapport SOC 206"
+  },
+  {
+    "id": 207,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 207",
+    "fr": "Exemple d'expression de rapport SOC 207"
+  },
+  {
+    "id": 208,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 208",
+    "fr": "Exemple d'expression de rapport SOC 208"
+  },
+  {
+    "id": 209,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 209",
+    "fr": "Exemple d'expression de rapport SOC 209"
+  },
+  {
+    "id": 210,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 210",
+    "fr": "Exemple d'expression de rapport SOC 210"
+  },
+  {
+    "id": 211,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 211",
+    "fr": "Exemple d'expression de rapport SOC 211"
+  },
+  {
+    "id": 212,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 212",
+    "fr": "Exemple d'expression de rapport SOC 212"
+  },
+  {
+    "id": 213,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 213",
+    "fr": "Exemple d'expression de rapport SOC 213"
+  },
+  {
+    "id": 214,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 214",
+    "fr": "Exemple d'expression de rapport SOC 214"
+  },
+  {
+    "id": 215,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 215",
+    "fr": "Exemple d'expression de rapport SOC 215"
+  },
+  {
+    "id": 216,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 216",
+    "fr": "Exemple d'expression de rapport SOC 216"
+  },
+  {
+    "id": 217,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 217",
+    "fr": "Exemple d'expression de rapport SOC 217"
+  },
+  {
+    "id": 218,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 218",
+    "fr": "Exemple d'expression de rapport SOC 218"
+  },
+  {
+    "id": 219,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 219",
+    "fr": "Exemple d'expression de rapport SOC 219"
+  },
+  {
+    "id": 220,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 220",
+    "fr": "Exemple d'expression de rapport SOC 220"
+  },
+  {
+    "id": 221,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 221",
+    "fr": "Exemple d'expression de rapport SOC 221"
+  },
+  {
+    "id": 222,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 222",
+    "fr": "Exemple d'expression de rapport SOC 222"
+  },
+  {
+    "id": 223,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 223",
+    "fr": "Exemple d'expression de rapport SOC 223"
+  },
+  {
+    "id": 224,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 224",
+    "fr": "Exemple d'expression de rapport SOC 224"
+  },
+  {
+    "id": 225,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 225",
+    "fr": "Exemple d'expression de rapport SOC 225"
+  },
+  {
+    "id": 226,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 226",
+    "fr": "Exemple d'expression de rapport SOC 226"
+  },
+  {
+    "id": 227,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 227",
+    "fr": "Exemple d'expression de rapport SOC 227"
+  },
+  {
+    "id": 228,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 228",
+    "fr": "Exemple d'expression de rapport SOC 228"
+  },
+  {
+    "id": 229,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 229",
+    "fr": "Exemple d'expression de rapport SOC 229"
+  },
+  {
+    "id": 230,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 230",
+    "fr": "Exemple d'expression de rapport SOC 230"
+  },
+  {
+    "id": 231,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 231",
+    "fr": "Exemple d'expression de rapport SOC 231"
+  },
+  {
+    "id": 232,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 232",
+    "fr": "Exemple d'expression de rapport SOC 232"
+  },
+  {
+    "id": 233,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 233",
+    "fr": "Exemple d'expression de rapport SOC 233"
+  },
+  {
+    "id": 234,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 234",
+    "fr": "Exemple d'expression de rapport SOC 234"
+  },
+  {
+    "id": 235,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 235",
+    "fr": "Exemple d'expression de rapport SOC 235"
+  },
+  {
+    "id": 236,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 236",
+    "fr": "Exemple d'expression de rapport SOC 236"
+  },
+  {
+    "id": 237,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 237",
+    "fr": "Exemple d'expression de rapport SOC 237"
+  },
+  {
+    "id": 238,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 238",
+    "fr": "Exemple d'expression de rapport SOC 238"
+  },
+  {
+    "id": 239,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 239",
+    "fr": "Exemple d'expression de rapport SOC 239"
+  },
+  {
+    "id": 240,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 240",
+    "fr": "Exemple d'expression de rapport SOC 240"
+  },
+  {
+    "id": 241,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 241",
+    "fr": "Exemple d'expression de rapport SOC 241"
+  },
+  {
+    "id": 242,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 242",
+    "fr": "Exemple d'expression de rapport SOC 242"
+  },
+  {
+    "id": 243,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 243",
+    "fr": "Exemple d'expression de rapport SOC 243"
+  },
+  {
+    "id": 244,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 244",
+    "fr": "Exemple d'expression de rapport SOC 244"
+  },
+  {
+    "id": 245,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 245",
+    "fr": "Exemple d'expression de rapport SOC 245"
+  },
+  {
+    "id": 246,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 246",
+    "fr": "Exemple d'expression de rapport SOC 246"
+  },
+  {
+    "id": 247,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 247",
+    "fr": "Exemple d'expression de rapport SOC 247"
+  },
+  {
+    "id": 248,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 248",
+    "fr": "Exemple d'expression de rapport SOC 248"
+  },
+  {
+    "id": 249,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 249",
+    "fr": "Exemple d'expression de rapport SOC 249"
+  },
+  {
+    "id": 250,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 250",
+    "fr": "Exemple d'expression de rapport SOC 250"
+  },
+  {
+    "id": 251,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 251",
+    "fr": "Exemple d'expression de rapport SOC 251"
+  },
+  {
+    "id": 252,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 252",
+    "fr": "Exemple d'expression de rapport SOC 252"
+  },
+  {
+    "id": 253,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 253",
+    "fr": "Exemple d'expression de rapport SOC 253"
+  },
+  {
+    "id": 254,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 254",
+    "fr": "Exemple d'expression de rapport SOC 254"
+  },
+  {
+    "id": 255,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 255",
+    "fr": "Exemple d'expression de rapport SOC 255"
+  },
+  {
+    "id": 256,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 256",
+    "fr": "Exemple d'expression de rapport SOC 256"
+  },
+  {
+    "id": 257,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 257",
+    "fr": "Exemple d'expression de rapport SOC 257"
+  },
+  {
+    "id": 258,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 258",
+    "fr": "Exemple d'expression de rapport SOC 258"
+  },
+  {
+    "id": 259,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 259",
+    "fr": "Exemple d'expression de rapport SOC 259"
+  },
+  {
+    "id": 260,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 260",
+    "fr": "Exemple d'expression de rapport SOC 260"
+  },
+  {
+    "id": 261,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 261",
+    "fr": "Exemple d'expression de rapport SOC 261"
+  },
+  {
+    "id": 262,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 262",
+    "fr": "Exemple d'expression de rapport SOC 262"
+  },
+  {
+    "id": 263,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 263",
+    "fr": "Exemple d'expression de rapport SOC 263"
+  },
+  {
+    "id": 264,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 264",
+    "fr": "Exemple d'expression de rapport SOC 264"
+  },
+  {
+    "id": 265,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 265",
+    "fr": "Exemple d'expression de rapport SOC 265"
+  },
+  {
+    "id": 266,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 266",
+    "fr": "Exemple d'expression de rapport SOC 266"
+  },
+  {
+    "id": 267,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 267",
+    "fr": "Exemple d'expression de rapport SOC 267"
+  },
+  {
+    "id": 268,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 268",
+    "fr": "Exemple d'expression de rapport SOC 268"
+  },
+  {
+    "id": 269,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 269",
+    "fr": "Exemple d'expression de rapport SOC 269"
+  },
+  {
+    "id": 270,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 270",
+    "fr": "Exemple d'expression de rapport SOC 270"
+  },
+  {
+    "id": 271,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 271",
+    "fr": "Exemple d'expression de rapport SOC 271"
+  },
+  {
+    "id": 272,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 272",
+    "fr": "Exemple d'expression de rapport SOC 272"
+  },
+  {
+    "id": 273,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 273",
+    "fr": "Exemple d'expression de rapport SOC 273"
+  },
+  {
+    "id": 274,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 274",
+    "fr": "Exemple d'expression de rapport SOC 274"
+  },
+  {
+    "id": 275,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 275",
+    "fr": "Exemple d'expression de rapport SOC 275"
+  },
+  {
+    "id": 276,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 276",
+    "fr": "Exemple d'expression de rapport SOC 276"
+  },
+  {
+    "id": 277,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 277",
+    "fr": "Exemple d'expression de rapport SOC 277"
+  },
+  {
+    "id": 278,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 278",
+    "fr": "Exemple d'expression de rapport SOC 278"
+  },
+  {
+    "id": 279,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 279",
+    "fr": "Exemple d'expression de rapport SOC 279"
+  },
+  {
+    "id": 280,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 280",
+    "fr": "Exemple d'expression de rapport SOC 280"
+  },
+  {
+    "id": 281,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 281",
+    "fr": "Exemple d'expression de rapport SOC 281"
+  },
+  {
+    "id": 282,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 282",
+    "fr": "Exemple d'expression de rapport SOC 282"
+  },
+  {
+    "id": 283,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 283",
+    "fr": "Exemple d'expression de rapport SOC 283"
+  },
+  {
+    "id": 284,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 284",
+    "fr": "Exemple d'expression de rapport SOC 284"
+  },
+  {
+    "id": 285,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 285",
+    "fr": "Exemple d'expression de rapport SOC 285"
+  },
+  {
+    "id": 286,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 286",
+    "fr": "Exemple d'expression de rapport SOC 286"
+  },
+  {
+    "id": 287,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 287",
+    "fr": "Exemple d'expression de rapport SOC 287"
+  },
+  {
+    "id": 288,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 288",
+    "fr": "Exemple d'expression de rapport SOC 288"
+  },
+  {
+    "id": 289,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 289",
+    "fr": "Exemple d'expression de rapport SOC 289"
+  },
+  {
+    "id": 290,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 290",
+    "fr": "Exemple d'expression de rapport SOC 290"
+  },
+  {
+    "id": 291,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 291",
+    "fr": "Exemple d'expression de rapport SOC 291"
+  },
+  {
+    "id": 292,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 292",
+    "fr": "Exemple d'expression de rapport SOC 292"
+  },
+  {
+    "id": 293,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 293",
+    "fr": "Exemple d'expression de rapport SOC 293"
+  },
+  {
+    "id": 294,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 294",
+    "fr": "Exemple d'expression de rapport SOC 294"
+  },
+  {
+    "id": 295,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 295",
+    "fr": "Exemple d'expression de rapport SOC 295"
+  },
+  {
+    "id": 296,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 296",
+    "fr": "Exemple d'expression de rapport SOC 296"
+  },
+  {
+    "id": 297,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 297",
+    "fr": "Exemple d'expression de rapport SOC 297"
+  },
+  {
+    "id": 298,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 298",
+    "fr": "Exemple d'expression de rapport SOC 298"
+  },
+  {
+    "id": 299,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 299",
+    "fr": "Exemple d'expression de rapport SOC 299"
+  },
+  {
+    "id": 300,
+    "category": "SOC Reporting",
+    "en": "SOC reporting phrase example 300",
+    "fr": "Exemple d'expression de rapport SOC 300"
+  }
+]
